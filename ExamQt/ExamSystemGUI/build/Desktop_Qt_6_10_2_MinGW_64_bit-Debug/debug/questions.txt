@@ -1,0 +1,21 @@
+1
+Which of the following is an input device?
+Keyboard
+printer
+Monitor
+Speaer
+A
+3
+The operating system is a type of:
+Application software
+System software
+Game
+Hardware
+B
+4
+Software is:
+Physical Parts
+Mouse
+Screen
+Programs
+D
